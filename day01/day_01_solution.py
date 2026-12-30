@@ -1,10 +1,13 @@
 from collections import Counter
 from math import prod
+from pathlib import Path
 
-with open('/var/home/daniel/Documents/github/Advent-of-Code-2026/day01/day_01_sample.txt', 'r') as file:
+SCRIPT_DIR = Path(__file__).resolve().parent
+
+with open(SCRIPT_DIR / 'day_01_sample.txt', 'r') as file:
     sample_input = [line.rstrip('\n') for line in file]
 
-with open('/var/home/daniel/Documents/github/Advent-of-Code-2026/day01/day_01_input.txt', 'r') as file:
+with open(SCRIPT_DIR / 'day_01_input.txt', 'r') as file:
     puzzle_input = [line.rstrip('\n') for line in file]
 
 def solve_part_1 (input):
@@ -17,9 +20,13 @@ def solve_part_1 (input):
     return(result)
 
 
-print(f"Sample Part 1 solution is {solve_part_1(sample_input)}")
-print(f"Final Part 1 solution is {solve_part_1(puzzle_input)}")
+def solve_part_2 (input):
+    pass
+
 
 print(f"Sample Part 1 solution is {solve_part_1(sample_input)}")
 print(f"Final Part 1 solution is {solve_part_1(puzzle_input)}")
+
+print(f"Sample Part 2 solution is {solve_part_2(sample_input)}")
+print(f"Final Part 2 solution is {solve_part_2(puzzle_input)}")
 
