@@ -21,7 +21,13 @@ def solve_part_1 (input):
 
 
 def solve_part_2 (input):
-    pass
+    counts = Counter(input)
+
+    bottom3 = [int(num) for num, qty in counts.most_common()[-3:]]
+
+    result = prod(bottom3)
+
+    return(result)
 
 
 print(f"Sample Part 1 solution is {solve_part_1(sample_input)}")
