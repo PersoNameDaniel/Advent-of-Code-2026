@@ -20,6 +20,13 @@ def solve_part_1 (input):
     return(result)
 
 
+def solve_part_2 (input):
+    pass
+
+
 print(f"Sample Part 1 solution is {solve_part_1(sample_input)}")
 print(f"Final Part 1 solution is {solve_part_1(puzzle_input)}")
+
+print(f"Sample Part 2 solution is {solve_part_2(sample_input)}")
+print(f"Final Part 2 solution is {solve_part_2(puzzle_input)}")
 
